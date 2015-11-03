@@ -4,6 +4,7 @@
 
 ```
 BmobDebug.Register(msg => { Debug.WriteLine(msg); });
+BmobDebug.level = BmobDebug.Level.TRACE;
 ```
 
 在输出窗口，可以查看每次请求的appkey、请求数据。
